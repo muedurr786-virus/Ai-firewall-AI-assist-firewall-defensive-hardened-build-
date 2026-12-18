@@ -1,0 +1,13 @@
+python train_model.py data/
+
+# 1. First run: MONITOR mode only. Nothing can be blocked.
+
+sudo python3 ai_firewall.py
+
+# 2. Use your PC normally for a few days. Check ai_firewall_log.jsonl
+
+# for false "ALERT_WOULD_BLOCK" entries on apps you trust → add them to whitelist.txt
+
+# 3. Only then enable blocking:
+
+sudo python3 ai_firewall.py --enforce

@@ -1,0 +1,15 @@
+# Edit for your network — these IPs are NEVER blocked
+192.168.1.0/24    # my LAN (router, phones, laptops)
+8.8.8.8
+1.1.1.1
+
+
+
+# One IP or CIDR per line. These are NEVER blocked.
+# 127.0.0.0/8 and this machine's own IP are always protected automatically.
+# Reload without restart (Linux service):  sudo systemctl kill -s HUP aifirewall
+
+# --- EDIT FOR YOUR NETWORK ---
+192.168.1.0/24    # my LAN (router, laptops, phones)
+8.8.8.8
+1.1.1.1

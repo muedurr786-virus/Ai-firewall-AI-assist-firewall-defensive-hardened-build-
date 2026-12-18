@@ -1,0 +1,22 @@
+{
+  "iface": null,
+  "bpf": "ip",
+  "window_sec": 10,
+  "flow_idle_sec": 120,
+  "min_packets": 4,
+  "confidence": 0.97,
+  "block_seconds": 600,
+  "max_blocks_per_min": 5,
+  "max_active_blocks": 100,
+  "max_flows": 20000,
+  "max_scan_trackers": 20000,
+  "max_log_mb": 10,
+  "alert_cooldown_sec": 60,
+  "feature_clip_max": 1e9,
+  "require_model_hash": true,
+  "log_file": "ai_firewall_log.jsonl",
+  "model_path": "model.pkl",
+  "model_hash_path": "model.sha256",
+  "whitelist_file": "whitelist.txt",
+  "scan": { "syn": 30, "ports": 15, "window": 60 }
+}

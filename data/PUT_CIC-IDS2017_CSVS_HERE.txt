@@ -1,0 +1,3 @@
+Download the "MachineLearningCVE" CSV files from:
+https://www.unb.ca/cic/datasets/ids-2017.html
+Place all CSVs in this folder, then run:  python train_model.py data
